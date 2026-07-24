@@ -5,11 +5,10 @@
  
 ## Installation
  
-```bash
+After making this project I came to realise theres already a pypi project called Cider.py so not on pypi and therefore cannot be installed via 
 pip install ciderpy
-```
- 
-Requires Python 3.10+.
+
+Refer to Development for installation
  
 ## Quick start
  
