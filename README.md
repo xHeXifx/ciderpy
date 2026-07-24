@@ -9,7 +9,11 @@ After making this project I came to realise theres already a pypi project called
 pip install ciderpy
 
 Refer to Development for installation
- 
+
+## Docs
+Docs can be found at 
+https://xhexifx.github.io/ciderpy/
+
 ## Quick start
  
 ```python
