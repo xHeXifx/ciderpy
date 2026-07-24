@@ -1,0 +1,1172 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>&lt;no title&gt; &mdash; ciderpy 0.1.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=01f34227"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="#" class="icon icon-home">
+            ciderpy
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <!-- Local TOC -->
+              <div class="local-toc"><ul>
+<li><a class="reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">Cider</span></code></a><ul>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.add_to_library"><code class="docutils literal notranslate"><span class="pre">Cider.add_to_library()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.autoplay"><code class="docutils literal notranslate"><span class="pre">Cider.autoplay</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.clear_queue"><code class="docutils literal notranslate"><span class="pre">Cider.clear_queue()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.close"><code class="docutils literal notranslate"><span class="pre">Cider.close()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.is_playing"><code class="docutils literal notranslate"><span class="pre">Cider.is_playing</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.now_playing"><code class="docutils literal notranslate"><span class="pre">Cider.now_playing</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.pause"><code class="docutils literal notranslate"><span class="pre">Cider.pause()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.play"><code class="docutils literal notranslate"><span class="pre">Cider.play()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.previous_playback"><code class="docutils literal notranslate"><span class="pre">Cider.previous_playback()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.repeat_mode"><code class="docutils literal notranslate"><span class="pre">Cider.repeat_mode</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.seek"><code class="docutils literal notranslate"><span class="pre">Cider.seek()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.set_rating"><code class="docutils literal notranslate"><span class="pre">Cider.set_rating()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.set_volume"><code class="docutils literal notranslate"><span class="pre">Cider.set_volume()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.shuffle_mode"><code class="docutils literal notranslate"><span class="pre">Cider.shuffle_mode</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.skip_playback"><code class="docutils literal notranslate"><span class="pre">Cider.skip_playback()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.stop_playback"><code class="docutils literal notranslate"><span class="pre">Cider.stop_playback()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.toggle_autoplay"><code class="docutils literal notranslate"><span class="pre">Cider.toggle_autoplay()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.toggle_playback"><code class="docutils literal notranslate"><span class="pre">Cider.toggle_playback()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.toggle_repeat"><code class="docutils literal notranslate"><span class="pre">Cider.toggle_repeat()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.toggle_shuffle"><code class="docutils literal notranslate"><span class="pre">Cider.toggle_shuffle()</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.cider.Cider.volume"><code class="docutils literal notranslate"><span class="pre">Cider.volume</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ciderpy.models.Artwork"><code class="docutils literal notranslate"><span class="pre">Artwork</span></code></a><ul>
+<li><a class="reference internal" href="#ciderpy.models.Artwork.url"><code class="docutils literal notranslate"><span class="pre">Artwork.url</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.Artwork.width"><code class="docutils literal notranslate"><span class="pre">Artwork.width</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.Artwork.height"><code class="docutils literal notranslate"><span class="pre">Artwork.height</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.Artwork.has_p3"><code class="docutils literal notranslate"><span class="pre">Artwork.has_p3</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.Artwork.from_dict"><code class="docutils literal notranslate"><span class="pre">Artwork.from_dict()</span></code></a></li>
+<li><a class="reference internal" href="#id0"><code class="docutils literal notranslate"><span class="pre">Artwork.has_p3</span></code></a></li>
+<li><a class="reference internal" href="#id1"><code class="docutils literal notranslate"><span class="pre">Artwork.height</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.Artwork.sized_url"><code class="docutils literal notranslate"><span class="pre">Artwork.sized_url()</span></code></a></li>
+<li><a class="reference internal" href="#id2"><code class="docutils literal notranslate"><span class="pre">Artwork.url</span></code></a></li>
+<li><a class="reference internal" href="#id3"><code class="docutils literal notranslate"><span class="pre">Artwork.width</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying"><code class="docutils literal notranslate"><span class="pre">NowPlaying</span></code></a><ul>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.name"><code class="docutils literal notranslate"><span class="pre">NowPlaying.name</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.artist_name"><code class="docutils literal notranslate"><span class="pre">NowPlaying.artist_name</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.album_name"><code class="docutils literal notranslate"><span class="pre">NowPlaying.album_name</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.genre_names"><code class="docutils literal notranslate"><span class="pre">NowPlaying.genre_names</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.duration_in_millis"><code class="docutils literal notranslate"><span class="pre">NowPlaying.duration_in_millis</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.current_playback_time"><code class="docutils literal notranslate"><span class="pre">NowPlaying.current_playback_time</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.remaining_time"><code class="docutils literal notranslate"><span class="pre">NowPlaying.remaining_time</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.track_number"><code class="docutils literal notranslate"><span class="pre">NowPlaying.track_number</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.disc_number"><code class="docutils literal notranslate"><span class="pre">NowPlaying.disc_number</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.release_date"><code class="docutils literal notranslate"><span class="pre">NowPlaying.release_date</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.content_rating"><code class="docutils literal notranslate"><span class="pre">NowPlaying.content_rating</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.has_lyrics"><code class="docutils literal notranslate"><span class="pre">NowPlaying.has_lyrics</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.in_favorites"><code class="docutils literal notranslate"><span class="pre">NowPlaying.in_favorites</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.in_library"><code class="docutils literal notranslate"><span class="pre">NowPlaying.in_library</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.shuffle_mode"><code class="docutils literal notranslate"><span class="pre">NowPlaying.shuffle_mode</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.repeat_mode"><code class="docutils literal notranslate"><span class="pre">NowPlaying.repeat_mode</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.url"><code class="docutils literal notranslate"><span class="pre">NowPlaying.url</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.artwork"><code class="docutils literal notranslate"><span class="pre">NowPlaying.artwork</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.play_params"><code class="docutils literal notranslate"><span class="pre">NowPlaying.play_params</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.raw"><code class="docutils literal notranslate"><span class="pre">NowPlaying.raw</span></code></a></li>
+<li><a class="reference internal" href="#id4"><code class="docutils literal notranslate"><span class="pre">NowPlaying.album_name</span></code></a></li>
+<li><a class="reference internal" href="#id5"><code class="docutils literal notranslate"><span class="pre">NowPlaying.artist_name</span></code></a></li>
+<li><a class="reference internal" href="#id6"><code class="docutils literal notranslate"><span class="pre">NowPlaying.artwork</span></code></a></li>
+<li><a class="reference internal" href="#id7"><code class="docutils literal notranslate"><span class="pre">NowPlaying.content_rating</span></code></a></li>
+<li><a class="reference internal" href="#id8"><code class="docutils literal notranslate"><span class="pre">NowPlaying.current_playback_time</span></code></a></li>
+<li><a class="reference internal" href="#id9"><code class="docutils literal notranslate"><span class="pre">NowPlaying.disc_number</span></code></a></li>
+<li><a class="reference internal" href="#id10"><code class="docutils literal notranslate"><span class="pre">NowPlaying.duration_in_millis</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.duration_seconds"><code class="docutils literal notranslate"><span class="pre">NowPlaying.duration_seconds</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.from_dict"><code class="docutils literal notranslate"><span class="pre">NowPlaying.from_dict()</span></code></a></li>
+<li><a class="reference internal" href="#id11"><code class="docutils literal notranslate"><span class="pre">NowPlaying.genre_names</span></code></a></li>
+<li><a class="reference internal" href="#id12"><code class="docutils literal notranslate"><span class="pre">NowPlaying.has_lyrics</span></code></a></li>
+<li><a class="reference internal" href="#id13"><code class="docutils literal notranslate"><span class="pre">NowPlaying.in_favorites</span></code></a></li>
+<li><a class="reference internal" href="#id14"><code class="docutils literal notranslate"><span class="pre">NowPlaying.in_library</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.is_repeating"><code class="docutils literal notranslate"><span class="pre">NowPlaying.is_repeating</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.is_shuffling"><code class="docutils literal notranslate"><span class="pre">NowPlaying.is_shuffling</span></code></a></li>
+<li><a class="reference internal" href="#id15"><code class="docutils literal notranslate"><span class="pre">NowPlaying.name</span></code></a></li>
+<li><a class="reference internal" href="#id16"><code class="docutils literal notranslate"><span class="pre">NowPlaying.play_params</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.NowPlaying.progress"><code class="docutils literal notranslate"><span class="pre">NowPlaying.progress</span></code></a></li>
+<li><a class="reference internal" href="#id17"><code class="docutils literal notranslate"><span class="pre">NowPlaying.raw</span></code></a></li>
+<li><a class="reference internal" href="#id18"><code class="docutils literal notranslate"><span class="pre">NowPlaying.release_date</span></code></a></li>
+<li><a class="reference internal" href="#id19"><code class="docutils literal notranslate"><span class="pre">NowPlaying.remaining_time</span></code></a></li>
+<li><a class="reference internal" href="#id20"><code class="docutils literal notranslate"><span class="pre">NowPlaying.repeat_mode</span></code></a></li>
+<li><a class="reference internal" href="#id21"><code class="docutils literal notranslate"><span class="pre">NowPlaying.shuffle_mode</span></code></a></li>
+<li><a class="reference internal" href="#id22"><code class="docutils literal notranslate"><span class="pre">NowPlaying.track_number</span></code></a></li>
+<li><a class="reference internal" href="#id23"><code class="docutils literal notranslate"><span class="pre">NowPlaying.url</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ciderpy.models.PlayParams"><code class="docutils literal notranslate"><span class="pre">PlayParams</span></code></a><ul>
+<li><a class="reference internal" href="#ciderpy.models.PlayParams.id"><code class="docutils literal notranslate"><span class="pre">PlayParams.id</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.PlayParams.kind"><code class="docutils literal notranslate"><span class="pre">PlayParams.kind</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.PlayParams.catalog_id"><code class="docutils literal notranslate"><span class="pre">PlayParams.catalog_id</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.PlayParams.is_library"><code class="docutils literal notranslate"><span class="pre">PlayParams.is_library</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.PlayParams.reporting"><code class="docutils literal notranslate"><span class="pre">PlayParams.reporting</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.PlayParams.reporting_id"><code class="docutils literal notranslate"><span class="pre">PlayParams.reporting_id</span></code></a></li>
+<li><a class="reference internal" href="#id24"><code class="docutils literal notranslate"><span class="pre">PlayParams.catalog_id</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.models.PlayParams.from_dict"><code class="docutils literal notranslate"><span class="pre">PlayParams.from_dict()</span></code></a></li>
+<li><a class="reference internal" href="#id25"><code class="docutils literal notranslate"><span class="pre">PlayParams.id</span></code></a></li>
+<li><a class="reference internal" href="#id26"><code class="docutils literal notranslate"><span class="pre">PlayParams.is_library</span></code></a></li>
+<li><a class="reference internal" href="#id27"><code class="docutils literal notranslate"><span class="pre">PlayParams.kind</span></code></a></li>
+<li><a class="reference internal" href="#id28"><code class="docutils literal notranslate"><span class="pre">PlayParams.reporting</span></code></a></li>
+<li><a class="reference internal" href="#id29"><code class="docutils literal notranslate"><span class="pre">PlayParams.reporting_id</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ciderpy.exceptions.CiderAPIError"><code class="docutils literal notranslate"><span class="pre">CiderAPIError</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.exceptions.CiderConnectionError"><code class="docutils literal notranslate"><span class="pre">CiderConnectionError</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.exceptions.CiderError"><code class="docutils literal notranslate"><span class="pre">CiderError</span></code></a></li>
+<li><a class="reference internal" href="#ciderpy.exceptions.CiderUnauthenticated"><code class="docutils literal notranslate"><span class="pre">CiderUnauthenticated</span></code></a></li>
+</ul>
+</div>
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="#">ciderpy</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="#" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">&lt;no title&gt;</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/index.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <dl class="py class" id="module-ciderpy.cider">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ciderpy.cider.</span></span><span class="sig-name descname"><span class="pre">Cider</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">base_url</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'http://127.0.0.1:10767'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">api_key</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">5.0</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider" title="Link to this definition"></a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Client for a locally running Cider instance’s RPC API.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>base_url</strong> (<em>str</em>) – Base URL of the Cider RPC server, including scheme
+and port. Defaults to <code class="docutils literal notranslate"><span class="pre">http://127.0.0.1:10767</span></code>. Use
+<code class="docutils literal notranslate"><span class="pre">http://[::1]:10767</span></code> if IPv4 is disabled on your system.</p></li>
+<li><p><strong>api_key</strong> (<em>str</em><em> | </em><em>None</em>) – The app token from Cider’s
+<strong>Settings -&gt; Connectivity -&gt; Manage External Application
+Access to Cider</strong> menu. Not required if authentication has
+been disabled in Cider’s settings.</p></li>
+<li><p><strong>timeout</strong> (<em>float</em>) – Timeout, in seconds, applied to every request made by
+this client. Defaults to 5 seconds.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference internal" href="#ciderpy.exceptions.CiderConnectionError" title="ciderpy.exceptions.CiderConnectionError"><strong>CiderConnectionError</strong></a> – If the Cider RPC server can’t be reached
+    at <code class="docutils literal notranslate"><span class="pre">base_url</span></code> when the client is constructed.</p>
+</dd>
+</dl>
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.add_to_library">
+<span class="sig-name descname"><span class="pre">add_to_library</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.add_to_library"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.add_to_library" title="Link to this definition"></a></dt>
+<dd><p>Add the currently playing item to the user’s library.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.autoplay">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">autoplay</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#ciderpy.cider.Cider.autoplay" title="Link to this definition"></a></dt>
+<dd><p>Whether autoplay is currently enabled.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.clear_queue">
+<span class="sig-name descname"><span class="pre">clear_queue</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.clear_queue"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.clear_queue" title="Link to this definition"></a></dt>
+<dd><p>Remove all items from the playback queue.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.close">
+<span class="sig-name descname"><span class="pre">close</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.close"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.close" title="Link to this definition"></a></dt>
+<dd><p>Close the underlying HTTP session.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.is_playing">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">is_playing</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#ciderpy.cider.Cider.is_playing" title="Link to this definition"></a></dt>
+<dd><p>Whether a track is currently playing.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Raises<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="#ciderpy.exceptions.CiderAPIError" title="ciderpy.exceptions.CiderAPIError"><strong>CiderAPIError</strong></a> – If the API response is malformed.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.now_playing">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">now_playing</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#ciderpy.models.NowPlaying" title="ciderpy.models.NowPlaying"><span class="pre">NowPlaying</span></a></span><a class="headerlink" href="#ciderpy.cider.Cider.now_playing" title="Link to this definition"></a></dt>
+<dd><p>The currently playing track, as a typed <code class="xref py py-class docutils literal notranslate"><span class="pre">NowPlaying</span></code>.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>A <code class="xref py py-class docutils literal notranslate"><span class="pre">NowPlaying</span></code> instance. Any field
+not explicitly modeled is still available via
+<code class="docutils literal notranslate"><span class="pre">now_playing.raw</span></code>.</p>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference internal" href="#ciderpy.exceptions.CiderAPIError" title="ciderpy.exceptions.CiderAPIError"><strong>CiderAPIError</strong></a> – If the API response is malformed.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.pause">
+<span class="sig-name descname"><span class="pre">pause</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.pause"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.pause" title="Link to this definition"></a></dt>
+<dd><p>Pause the currently playing item. No-op if already paused.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.play">
+<span class="sig-name descname"><span class="pre">play</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.play"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.play" title="Link to this definition"></a></dt>
+<dd><p>Resume playback of the current item.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.previous_playback">
+<span class="sig-name descname"><span class="pre">previous_playback</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.previous_playback"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.previous_playback" title="Link to this definition"></a></dt>
+<dd><p>Go back to the previously played item.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.repeat_mode">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">repeat_mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#ciderpy.cider.Cider.repeat_mode" title="Link to this definition"></a></dt>
+<dd><p><code class="docutils literal notranslate"><span class="pre">0</span></code> off, <code class="docutils literal notranslate"><span class="pre">1</span></code> repeat song, <code class="docutils literal notranslate"><span class="pre">2</span></code> repeat all.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Current repeat mode</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.seek">
+<span class="sig-name descname"><span class="pre">seek</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">seconds</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.seek"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.seek" title="Link to this definition"></a></dt>
+<dd><p>Seek to a specific position in the currently playing item.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>seconds</strong> (<em>float</em>) – Position to seek to, in seconds. Note that
+<code class="xref py py-attr docutils literal notranslate"><span class="pre">NowPlaying.duration_in_millis</span></code> is in
+milliseconds and must be divided by 1000 first.</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.set_rating">
+<span class="sig-name descname"><span class="pre">set_rating</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">rating</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.set_rating"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.set_rating" title="Link to this definition"></a></dt>
+<dd><p>Rate the currently playing item.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>rating</strong> (<em>int</em>) – <code class="docutils literal notranslate"><span class="pre">-1</span></code> for dislike, <code class="docutils literal notranslate"><span class="pre">0</span></code> to clear the rating, or
+<code class="docutils literal notranslate"><span class="pre">1</span></code> for like.</p>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>ValueError</strong> – If <code class="docutils literal notranslate"><span class="pre">rating</span></code> isn’t one of <code class="docutils literal notranslate"><span class="pre">-1</span></code>, <code class="docutils literal notranslate"><span class="pre">0</span></code>, <code class="docutils literal notranslate"><span class="pre">1</span></code>.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.set_volume">
+<span class="sig-name descname"><span class="pre">set_volume</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">volume</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.set_volume"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.set_volume" title="Link to this definition"></a></dt>
+<dd><p>Set the playback volume.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>volume</strong> (<em>float</em>) – A value between <code class="docutils literal notranslate"><span class="pre">0</span></code> (muted) and <code class="docutils literal notranslate"><span class="pre">1</span></code> (full volume).</p>
+</dd>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><strong>ValueError</strong> – If <code class="docutils literal notranslate"><span class="pre">volume</span></code> is outside the <code class="docutils literal notranslate"><span class="pre">0</span></code>-<code class="docutils literal notranslate"><span class="pre">1</span></code> range.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.shuffle_mode">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">shuffle_mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#ciderpy.cider.Cider.shuffle_mode" title="Link to this definition"></a></dt>
+<dd><p><code class="docutils literal notranslate"><span class="pre">0</span></code> off, <code class="docutils literal notranslate"><span class="pre">1</span></code> on.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Current shuffle mode</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.skip_playback">
+<span class="sig-name descname"><span class="pre">skip_playback</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.skip_playback"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.skip_playback" title="Link to this definition"></a></dt>
+<dd><p>Skip to the next item in the queue.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.stop_playback">
+<span class="sig-name descname"><span class="pre">stop_playback</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.stop_playback"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.stop_playback" title="Link to this definition"></a></dt>
+<dd><p>Stop playback and clear the current item, keeping the queue.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.toggle_autoplay">
+<span class="sig-name descname"><span class="pre">toggle_autoplay</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.toggle_autoplay"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.toggle_autoplay" title="Link to this definition"></a></dt>
+<dd><p>Toggle autoplay on or off.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.toggle_playback">
+<span class="sig-name descname"><span class="pre">toggle_playback</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.toggle_playback"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.toggle_playback" title="Link to this definition"></a></dt>
+<dd><p>Toggle between play and pause.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.toggle_repeat">
+<span class="sig-name descname"><span class="pre">toggle_repeat</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.toggle_repeat"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.toggle_repeat" title="Link to this definition"></a></dt>
+<dd><p>Cycle repeat mode: repeat song -&gt; repeat all -&gt; off.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.toggle_shuffle">
+<span class="sig-name descname"><span class="pre">toggle_shuffle</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/cider.html#Cider.toggle_shuffle"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.cider.Cider.toggle_shuffle" title="Link to this definition"></a></dt>
+<dd><p>Toggle shuffle on or off.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="ciderpy.cider.Cider.volume">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">volume</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#ciderpy.cider.Cider.volume" title="Link to this definition"></a></dt>
+<dd><p>Current playback volume, between <code class="docutils literal notranslate"><span class="pre">0</span></code> (muted) and <code class="docutils literal notranslate"><span class="pre">1</span></code> (full).</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class" id="module-ciderpy.models">
+<dt class="sig sig-object py" id="ciderpy.models.Artwork">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ciderpy.models.</span></span><span class="sig-name descname"><span class="pre">Artwork</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">url</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">width</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">height</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">has_p3</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/models.html#Artwork"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.models.Artwork" title="Link to this definition"></a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Artwork metadata for a track’s album art.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>url</strong> (<em>str</em>)</p></li>
+<li><p><strong>width</strong> (<em>int</em>)</p></li>
+<li><p><strong>height</strong> (<em>int</em>)</p></li>
+<li><p><strong>has_p3</strong> (<em>bool</em>)</p></li>
+</ul>
+</dd>
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.Artwork.url">
+<span class="sig-name descname"><span class="pre">url</span></span><a class="headerlink" href="#ciderpy.models.Artwork.url" title="Link to this definition"></a></dt>
+<dd><p>Templated or direct URL to the artwork image. If the URL
+contains <code class="docutils literal notranslate"><span class="pre">{w}x{h}</span></code>, use <a class="reference internal" href="#ciderpy.models.Artwork.sized_url" title="ciderpy.models.Artwork.sized_url"><code class="xref py py-meth docutils literal notranslate"><span class="pre">sized_url()</span></code></a> to fill it in.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.Artwork.width">
+<span class="sig-name descname"><span class="pre">width</span></span><a class="headerlink" href="#ciderpy.models.Artwork.width" title="Link to this definition"></a></dt>
+<dd><p>Native width of the artwork in pixels.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>int</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.Artwork.height">
+<span class="sig-name descname"><span class="pre">height</span></span><a class="headerlink" href="#ciderpy.models.Artwork.height" title="Link to this definition"></a></dt>
+<dd><p>Native height of the artwork in pixels.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>int</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.Artwork.has_p3">
+<span class="sig-name descname"><span class="pre">has_p3</span></span><a class="headerlink" href="#ciderpy.models.Artwork.has_p3" title="Link to this definition"></a></dt>
+<dd><p>Whether the artwork is encoded in the P3 color space.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.models.Artwork.from_dict">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">from_dict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">data</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/models.html#Artwork.from_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.models.Artwork.from_dict" title="Link to this definition"></a></dt>
+<dd><p>Build an <a class="reference internal" href="#ciderpy.models.Artwork" title="ciderpy.models.Artwork"><code class="xref py py-class docutils literal notranslate"><span class="pre">Artwork</span></code></a> from a raw Apple Music API dict.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>data</strong> (<em>dict</em><em>[</em><em>str</em><em>, </em><em>Any</em><em>] </em><em>| </em><em>None</em>)</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference internal" href="#ciderpy.models.Artwork" title="ciderpy.models.Artwork"><em>Artwork</em></a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id0">
+<span class="sig-name descname"><span class="pre">has_p3</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">False</span></span><a class="headerlink" href="#id0" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id1">
+<span class="sig-name descname"><span class="pre">height</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0</span></span><a class="headerlink" href="#id1" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.models.Artwork.sized_url">
+<span class="sig-name descname"><span class="pre">sized_url</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">width</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">height</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/models.html#Artwork.sized_url"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.models.Artwork.sized_url" title="Link to this definition"></a></dt>
+<dd><p>Return the artwork URL with a specific pixel size filled in.</p>
+<p>Handles both the <code class="docutils literal notranslate"><span class="pre">{w}x{h}</span></code> template style and the
+<code class="docutils literal notranslate"><span class="pre">600x600bb.png</span></code> fixed-size style returned by different
+endpoints, falling back to the raw URL if neither pattern is
+found.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>width</strong> (<em>int</em>) – Desired width in pixels.</p></li>
+<li><p><strong>height</strong> (<em>int</em>) – Desired height in pixels.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>The artwork URL resized to the requested dimensions.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id2">
+<span class="sig-name descname"><span class="pre">url</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">''</span></span><a class="headerlink" href="#id2" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id3">
+<span class="sig-name descname"><span class="pre">width</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0</span></span><a class="headerlink" href="#id3" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ciderpy.models.</span></span><span class="sig-name descname"><span class="pre">NowPlaying</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">artist_name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">album_name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">genre_names</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;factory&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">duration_in_millis</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">current_playback_time</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">remaining_time</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">track_number</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">disc_number</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">release_date</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">content_rating</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">has_lyrics</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">in_favorites</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">in_library</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">shuffle_mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">repeat_mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">url</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">artwork</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;factory&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">play_params</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;factory&gt;</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">raw</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">&lt;factory&gt;</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/models.html#NowPlaying"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.models.NowPlaying" title="Link to this definition"></a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>The currently playing track, as returned by <code class="docutils literal notranslate"><span class="pre">/now-playing</span></code>.</p>
+<p>This mirrors the Apple Music API “song” attributes object that
+Cider passes through, with common fields promoted to typed,
+<code class="docutils literal notranslate"><span class="pre">snake_case</span></code> attributes. Any field returned by the API that
+isn’t explicitly modeled here is still available via <a class="reference internal" href="#id17" title="ciderpy.models.NowPlaying.raw"><code class="xref py py-attr docutils literal notranslate"><span class="pre">raw</span></code></a>.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>name</strong> (<em>str</em>)</p></li>
+<li><p><strong>artist_name</strong> (<em>str</em>)</p></li>
+<li><p><strong>album_name</strong> (<em>str</em>)</p></li>
+<li><p><strong>genre_names</strong> (<em>list</em><em>[</em><em>str</em><em>]</em>)</p></li>
+<li><p><strong>duration_in_millis</strong> (<em>int</em>)</p></li>
+<li><p><strong>current_playback_time</strong> (<em>float</em>)</p></li>
+<li><p><strong>remaining_time</strong> (<em>float</em>)</p></li>
+<li><p><strong>track_number</strong> (<em>int</em>)</p></li>
+<li><p><strong>disc_number</strong> (<em>int</em>)</p></li>
+<li><p><strong>release_date</strong> (<em>str</em>)</p></li>
+<li><p><strong>content_rating</strong> (<em>str</em><em> | </em><em>None</em>)</p></li>
+<li><p><strong>has_lyrics</strong> (<em>bool</em>)</p></li>
+<li><p><strong>in_favorites</strong> (<em>bool</em>)</p></li>
+<li><p><strong>in_library</strong> (<em>bool</em>)</p></li>
+<li><p><strong>shuffle_mode</strong> (<em>int</em>)</p></li>
+<li><p><strong>repeat_mode</strong> (<em>int</em>)</p></li>
+<li><p><strong>url</strong> (<em>str</em><em> | </em><em>None</em>)</p></li>
+<li><p><strong>artwork</strong> (<a class="reference internal" href="#ciderpy.models.Artwork" title="ciderpy.models.Artwork"><em>Artwork</em></a>)</p></li>
+<li><p><strong>play_params</strong> (<a class="reference internal" href="#ciderpy.models.PlayParams" title="ciderpy.models.PlayParams"><em>PlayParams</em></a>)</p></li>
+<li><p><strong>raw</strong> (<em>dict</em><em>[</em><em>str</em><em>, </em><em>Any</em><em>]</em>)</p></li>
+</ul>
+</dd>
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.name">
+<span class="sig-name descname"><span class="pre">name</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.name" title="Link to this definition"></a></dt>
+<dd><p>Track title.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.artist_name">
+<span class="sig-name descname"><span class="pre">artist_name</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.artist_name" title="Link to this definition"></a></dt>
+<dd><p>Primary artist name.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.album_name">
+<span class="sig-name descname"><span class="pre">album_name</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.album_name" title="Link to this definition"></a></dt>
+<dd><p>Album title.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.genre_names">
+<span class="sig-name descname"><span class="pre">genre_names</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.genre_names" title="Link to this definition"></a></dt>
+<dd><p>Genres associated with the track.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>list[str]</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.duration_in_millis">
+<span class="sig-name descname"><span class="pre">duration_in_millis</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.duration_in_millis" title="Link to this definition"></a></dt>
+<dd><p>Total track duration, in milliseconds.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>int</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.current_playback_time">
+<span class="sig-name descname"><span class="pre">current_playback_time</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.current_playback_time" title="Link to this definition"></a></dt>
+<dd><p>Elapsed playback time, in seconds.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>float</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.remaining_time">
+<span class="sig-name descname"><span class="pre">remaining_time</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.remaining_time" title="Link to this definition"></a></dt>
+<dd><p>Remaining playback time, in seconds.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>float</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.track_number">
+<span class="sig-name descname"><span class="pre">track_number</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.track_number" title="Link to this definition"></a></dt>
+<dd><p>Track’s position on its disc.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>int</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.disc_number">
+<span class="sig-name descname"><span class="pre">disc_number</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.disc_number" title="Link to this definition"></a></dt>
+<dd><p>Disc number within the album.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>int</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.release_date">
+<span class="sig-name descname"><span class="pre">release_date</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.release_date" title="Link to this definition"></a></dt>
+<dd><p>Release date string as returned by the API
+(format varies between <code class="docutils literal notranslate"><span class="pre">YYYY-MM-DD</span></code> and full ISO 8601
+depending on endpoint).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.content_rating">
+<span class="sig-name descname"><span class="pre">content_rating</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.content_rating" title="Link to this definition"></a></dt>
+<dd><p>e.g. <code class="docutils literal notranslate"><span class="pre">&quot;explicit&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;clean&quot;</span></code>, or <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str | None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.has_lyrics">
+<span class="sig-name descname"><span class="pre">has_lyrics</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.has_lyrics" title="Link to this definition"></a></dt>
+<dd><p>Whether lyrics are available for this track.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.in_favorites">
+<span class="sig-name descname"><span class="pre">in_favorites</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.in_favorites" title="Link to this definition"></a></dt>
+<dd><p>Whether the track is marked as a favorite.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.in_library">
+<span class="sig-name descname"><span class="pre">in_library</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.in_library" title="Link to this definition"></a></dt>
+<dd><p>Whether the track has been added to the user’s
+library.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.shuffle_mode">
+<span class="sig-name descname"><span class="pre">shuffle_mode</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.shuffle_mode" title="Link to this definition"></a></dt>
+<dd><p><code class="docutils literal notranslate"><span class="pre">0</span></code> (off) or <code class="docutils literal notranslate"><span class="pre">1</span></code> (on).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>int</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.repeat_mode">
+<span class="sig-name descname"><span class="pre">repeat_mode</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.repeat_mode" title="Link to this definition"></a></dt>
+<dd><p><code class="docutils literal notranslate"><span class="pre">0</span></code> (off), <code class="docutils literal notranslate"><span class="pre">1</span></code> (repeat song), <code class="docutils literal notranslate"><span class="pre">2</span></code> (repeat all).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>int</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.url">
+<span class="sig-name descname"><span class="pre">url</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.url" title="Link to this definition"></a></dt>
+<dd><p>Apple Music web URL for the track, if available.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str | None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.artwork">
+<span class="sig-name descname"><span class="pre">artwork</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.artwork" title="Link to this definition"></a></dt>
+<dd><p><a class="reference internal" href="#ciderpy.models.Artwork" title="ciderpy.models.Artwork"><code class="xref py py-class docutils literal notranslate"><span class="pre">Artwork</span></code></a> metadata for the album art.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="#ciderpy.models.Artwork" title="ciderpy.models.Artwork">ciderpy.models.Artwork</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.play_params">
+<span class="sig-name descname"><span class="pre">play_params</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.play_params" title="Link to this definition"></a></dt>
+<dd><p><a class="reference internal" href="#ciderpy.models.PlayParams" title="ciderpy.models.PlayParams"><code class="xref py py-class docutils literal notranslate"><span class="pre">PlayParams</span></code></a> playback identifiers.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="#ciderpy.models.PlayParams" title="ciderpy.models.PlayParams">ciderpy.models.PlayParams</a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.raw">
+<span class="sig-name descname"><span class="pre">raw</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.raw" title="Link to this definition"></a></dt>
+<dd><p>The complete, unmodified dict returned by the API, for
+access to any field not explicitly modeled above.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>dict[str, Any]</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id4">
+<span class="sig-name descname"><span class="pre">album_name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">''</span></span><a class="headerlink" href="#id4" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id5">
+<span class="sig-name descname"><span class="pre">artist_name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">''</span></span><a class="headerlink" href="#id5" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id6">
+<span class="sig-name descname"><span class="pre">artwork</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#ciderpy.models.Artwork" title="ciderpy.models.Artwork"><span class="pre">Artwork</span></a></span><a class="headerlink" href="#id6" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id7">
+<span class="sig-name descname"><span class="pre">content_rating</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#id7" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id8">
+<span class="sig-name descname"><span class="pre">current_playback_time</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.0</span></span><a class="headerlink" href="#id8" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id9">
+<span class="sig-name descname"><span class="pre">disc_number</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0</span></span><a class="headerlink" href="#id9" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id10">
+<span class="sig-name descname"><span class="pre">duration_in_millis</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0</span></span><a class="headerlink" href="#id10" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.duration_seconds">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">duration_seconds</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.duration_seconds" title="Link to this definition"></a></dt>
+<dd><p>Total track duration, in seconds.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.from_dict">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">from_dict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">data</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/models.html#NowPlaying.from_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.models.NowPlaying.from_dict" title="Link to this definition"></a></dt>
+<dd><p>Build a <a class="reference internal" href="#ciderpy.models.NowPlaying" title="ciderpy.models.NowPlaying"><code class="xref py py-class docutils literal notranslate"><span class="pre">NowPlaying</span></code></a> from the <code class="docutils literal notranslate"><span class="pre">info</span></code> dict returned by
+the Cider <code class="docutils literal notranslate"><span class="pre">/api/v1/playback/now-playing</span></code> endpoint.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>data</strong> (<em>dict</em><em>[</em><em>str</em><em>, </em><em>Any</em><em>]</em>) – The raw <code class="docutils literal notranslate"><span class="pre">info</span></code> dictionary from the API response.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>A populated <a class="reference internal" href="#ciderpy.models.NowPlaying" title="ciderpy.models.NowPlaying"><code class="xref py py-class docutils literal notranslate"><span class="pre">NowPlaying</span></code></a> instance. Unrecognized
+fields remain accessible via <a class="reference internal" href="#id17" title="ciderpy.models.NowPlaying.raw"><code class="xref py py-attr docutils literal notranslate"><span class="pre">raw</span></code></a>.</p>
+</dd>
+<dt class="field-odd">Return type<span class="colon">:</span></dt>
+<dd class="field-odd"><p><a class="reference internal" href="#ciderpy.models.NowPlaying" title="ciderpy.models.NowPlaying"><em>NowPlaying</em></a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id11">
+<span class="sig-name descname"><span class="pre">genre_names</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#id11" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id12">
+<span class="sig-name descname"><span class="pre">has_lyrics</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">False</span></span><a class="headerlink" href="#id12" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id13">
+<span class="sig-name descname"><span class="pre">in_favorites</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">False</span></span><a class="headerlink" href="#id13" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id14">
+<span class="sig-name descname"><span class="pre">in_library</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">False</span></span><a class="headerlink" href="#id14" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.is_repeating">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">is_repeating</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.is_repeating" title="Link to this definition"></a></dt>
+<dd><p>Whether any repeat mode (song or all) is currently enabled.</p>
+</dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.is_shuffling">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">is_shuffling</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.is_shuffling" title="Link to this definition"></a></dt>
+<dd><p>Whether shuffle is currently enabled.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id15">
+<span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">''</span></span><a class="headerlink" href="#id15" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id16">
+<span class="sig-name descname"><span class="pre">play_params</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#ciderpy.models.PlayParams" title="ciderpy.models.PlayParams"><span class="pre">PlayParams</span></a></span><a class="headerlink" href="#id16" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py property">
+<dt class="sig sig-object py" id="ciderpy.models.NowPlaying.progress">
+<span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">progress</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#ciderpy.models.NowPlaying.progress" title="Link to this definition"></a></dt>
+<dd><p>Playback progress as a fraction between 0.0 and 1.0.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id17">
+<span class="sig-name descname"><span class="pre">raw</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#id17" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id18">
+<span class="sig-name descname"><span class="pre">release_date</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">''</span></span><a class="headerlink" href="#id18" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id19">
+<span class="sig-name descname"><span class="pre">remaining_time</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.0</span></span><a class="headerlink" href="#id19" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id20">
+<span class="sig-name descname"><span class="pre">repeat_mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0</span></span><a class="headerlink" href="#id20" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id21">
+<span class="sig-name descname"><span class="pre">shuffle_mode</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0</span></span><a class="headerlink" href="#id21" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id22">
+<span class="sig-name descname"><span class="pre">track_number</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0</span></span><a class="headerlink" href="#id22" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id23">
+<span class="sig-name descname"><span class="pre">url</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#id23" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="ciderpy.models.PlayParams">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ciderpy.models.</span></span><span class="sig-name descname"><span class="pre">PlayParams</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">id</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">kind</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">catalog_id</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">is_library</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reporting</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reporting_id</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/models.html#PlayParams"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.models.PlayParams" title="Link to this definition"></a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Playback identifiers for the currently playing item.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>id</strong> (<em>str</em>)</p></li>
+<li><p><strong>kind</strong> (<em>str</em>)</p></li>
+<li><p><strong>catalog_id</strong> (<em>str</em><em> | </em><em>None</em>)</p></li>
+<li><p><strong>is_library</strong> (<em>bool</em>)</p></li>
+<li><p><strong>reporting</strong> (<em>bool</em>)</p></li>
+<li><p><strong>reporting_id</strong> (<em>str</em><em> | </em><em>None</em>)</p></li>
+</ul>
+</dd>
+</dl>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.PlayParams.id">
+<span class="sig-name descname"><span class="pre">id</span></span><a class="headerlink" href="#ciderpy.models.PlayParams.id" title="Link to this definition"></a></dt>
+<dd><p>Apple Music catalog/library identifier used for playback.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.PlayParams.kind">
+<span class="sig-name descname"><span class="pre">kind</span></span><a class="headerlink" href="#ciderpy.models.PlayParams.kind" title="Link to this definition"></a></dt>
+<dd><p>Item kind, e.g. <code class="docutils literal notranslate"><span class="pre">&quot;song&quot;</span></code>.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.PlayParams.catalog_id">
+<span class="sig-name descname"><span class="pre">catalog_id</span></span><a class="headerlink" href="#ciderpy.models.PlayParams.catalog_id" title="Link to this definition"></a></dt>
+<dd><p>Catalog identifier, when the item is also in the
+user’s library (present on library items).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str | None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.PlayParams.is_library">
+<span class="sig-name descname"><span class="pre">is_library</span></span><a class="headerlink" href="#ciderpy.models.PlayParams.is_library" title="Link to this definition"></a></dt>
+<dd><p>Whether this item is a library item rather than a
+pure catalog item.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.PlayParams.reporting">
+<span class="sig-name descname"><span class="pre">reporting</span></span><a class="headerlink" href="#ciderpy.models.PlayParams.reporting" title="Link to this definition"></a></dt>
+<dd><p>Whether playback reporting is enabled for this item.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>bool</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="ciderpy.models.PlayParams.reporting_id">
+<span class="sig-name descname"><span class="pre">reporting_id</span></span><a class="headerlink" href="#ciderpy.models.PlayParams.reporting_id" title="Link to this definition"></a></dt>
+<dd><p>Identifier used for playback reporting.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>str | None</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id24">
+<span class="sig-name descname"><span class="pre">catalog_id</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#id24" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="ciderpy.models.PlayParams.from_dict">
+<span class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">from_dict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">data</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/models.html#PlayParams.from_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.models.PlayParams.from_dict" title="Link to this definition"></a></dt>
+<dd><p>Build a <a class="reference internal" href="#ciderpy.models.PlayParams" title="ciderpy.models.PlayParams"><code class="xref py py-class docutils literal notranslate"><span class="pre">PlayParams</span></code></a> from a raw Apple Music API dict.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>data</strong> (<em>dict</em><em>[</em><em>str</em><em>, </em><em>Any</em><em>] </em><em>| </em><em>None</em>)</p>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference internal" href="#ciderpy.models.PlayParams" title="ciderpy.models.PlayParams"><em>PlayParams</em></a></p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id25">
+<span class="sig-name descname"><span class="pre">id</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">''</span></span><a class="headerlink" href="#id25" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id26">
+<span class="sig-name descname"><span class="pre">is_library</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">False</span></span><a class="headerlink" href="#id26" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id27">
+<span class="sig-name descname"><span class="pre">kind</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">''</span></span><a class="headerlink" href="#id27" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id28">
+<span class="sig-name descname"><span class="pre">reporting</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">False</span></span><a class="headerlink" href="#id28" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="id29">
+<span class="sig-name descname"><span class="pre">reporting_id</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">None</span></span><a class="headerlink" href="#id29" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py exception" id="module-ciderpy.exceptions">
+<dt class="sig sig-object py" id="ciderpy.exceptions.CiderAPIError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ciderpy.exceptions.</span></span><span class="sig-name descname"><span class="pre">CiderAPIError</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">message</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">status_code</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/ciderpy/exceptions.html#CiderAPIError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.exceptions.CiderAPIError" title="Link to this definition"></a></dt>
+<dd><p>Bases: <a class="reference internal" href="#ciderpy.exceptions.CiderError" title="ciderpy.exceptions.CiderError"><code class="xref py py-class docutils literal notranslate"><span class="pre">CiderError</span></code></a></p>
+<p>Raised when Cider responds with an unexpected status code or body.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>message</strong> (<em>str</em>)</p></li>
+<li><p><strong>status_code</strong> (<em>int</em><em> | </em><em>None</em>)</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="ciderpy.exceptions.CiderConnectionError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ciderpy.exceptions.</span></span><span class="sig-name descname"><span class="pre">CiderConnectionError</span></span><a class="reference internal" href="_modules/ciderpy/exceptions.html#CiderConnectionError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.exceptions.CiderConnectionError" title="Link to this definition"></a></dt>
+<dd><p>Bases: <a class="reference internal" href="#ciderpy.exceptions.CiderError" title="ciderpy.exceptions.CiderError"><code class="xref py py-class docutils literal notranslate"><span class="pre">CiderError</span></code></a></p>
+<p>Raised when the Cider RPC server can’t be reached at all.</p>
+<p>This covers connection refused, DNS failures, and timeouts -
+situations where Cider is likely not running, the wrong
+host/port was configured, or the network is unreachable.</p>
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="ciderpy.exceptions.CiderError">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ciderpy.exceptions.</span></span><span class="sig-name descname"><span class="pre">CiderError</span></span><a class="reference internal" href="_modules/ciderpy/exceptions.html#CiderError"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.exceptions.CiderError" title="Link to this definition"></a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">Exception</span></code></p>
+<p>Base class for all errors raised by this package.</p>
+</dd></dl>
+
+<dl class="py exception">
+<dt class="sig sig-object py" id="ciderpy.exceptions.CiderUnauthenticated">
+<span class="property"><span class="k"><span class="pre">exception</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">ciderpy.exceptions.</span></span><span class="sig-name descname"><span class="pre">CiderUnauthenticated</span></span><a class="reference internal" href="_modules/ciderpy/exceptions.html#CiderUnauthenticated"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#ciderpy.exceptions.CiderUnauthenticated" title="Link to this definition"></a></dt>
+<dd><p>Bases: <a class="reference internal" href="#ciderpy.exceptions.CiderError" title="ciderpy.exceptions.CiderError"><code class="xref py py-class docutils literal notranslate"><span class="pre">CiderError</span></code></a></p>
+<p>Raised when a request is rejected for lacking a valid API token.</p>
+<p>Check that <code class="docutils literal notranslate"><span class="pre">api_key</span></code> was passed to <code class="xref py py-class docutils literal notranslate"><span class="pre">Cider</span></code>
+and matches the token shown in Cider’s
+<strong>Settings -&gt; Connectivity -&gt; Manage External Application Access</strong>.</p>
+</dd></dl>
+
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright .</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
